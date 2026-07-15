@@ -1,0 +1,12 @@
+﻿{
+  "runtime": {
+    "data": "code_publish/data/long_data_for_tree.csv",
+    "output_root": "code_publish/output/model_runs"
+  },
+  "models": {
+    "tree_vb": {
+      "kind": "deterministic"
+    }
+  }
+}
+

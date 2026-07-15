@@ -1,0 +1,10 @@
+arviz
+matplotlib
+numpy
+pandas
+PyMC
+scipy
+scikit-learn
+pypdf
+PyMuPDF
+

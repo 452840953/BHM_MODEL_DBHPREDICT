@@ -1,0 +1,187 @@
+{
+  "caps": [
+    "5",
+    "10",
+    "15",
+    "20",
+    "Inf"
+  ],
+  "trees": [
+    {
+      "Sample": "EB2-1",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.9995050538224448,
+      "Reported_RMSE": 0.9691754777969016,
+      "Curve_based_R2": 0.9363444752068308,
+      "Curve_based_RMSE": 4.110965502476571,
+      "Increment_RMSE": 2.337768441550713,
+      "Increment_Bias": -1.7839017667514678,
+      "PI95_mean_width": 44.5109709915644
+    },
+    {
+      "Sample": "EB2-10",
+      "AgeGroup": "Old",
+      "Reported_R2": 0.9239944329644592,
+      "Reported_RMSE": 8.243559149956456,
+      "Curve_based_R2": -4.351500514382825,
+      "Curve_based_RMSE": 20.444204789217594,
+      "Increment_RMSE": 9.167206795615432,
+      "Increment_Bias": 1.0816676391799018,
+      "PI95_mean_width": 69.56461346032745
+    },
+    {
+      "Sample": "EB2-12",
+      "AgeGroup": "Old",
+      "Reported_R2": 0.9834948095276796,
+      "Reported_RMSE": 5.200875373180697,
+      "Curve_based_R2": -0.7309537417166636,
+      "Curve_based_RMSE": 18.05487842746314,
+      "Increment_RMSE": 4.115872574110731,
+      "Increment_Bias": -3.5728756701415603,
+      "PI95_mean_width": 67.27696074242459
+    },
+    {
+      "Sample": "EB2-13",
+      "AgeGroup": "Middle",
+      "Reported_R2": 0.9851441153297776,
+      "Reported_RMSE": 2.8104117116707243,
+      "Curve_based_R2": -0.23688744010148732,
+      "Curve_based_RMSE": 6.773916943110688,
+      "Increment_RMSE": 2.2283060831566903,
+      "Increment_Bias": 1.0531765268229296,
+      "PI95_mean_width": 31.016771928320765
+    },
+    {
+      "Sample": "EB2-14",
+      "AgeGroup": "Middle",
+      "Reported_R2": 0.9568456773952508,
+      "Reported_RMSE": 8.17749724864935,
+      "Curve_based_R2": 0.5139875171110346,
+      "Curve_based_RMSE": 8.071490829292147,
+      "Increment_RMSE": 2.9881937263051253,
+      "Increment_Bias": -2.4709754544966898,
+      "PI95_mean_width": 56.33748802866816
+    },
+    {
+      "Sample": "EB2-15",
+      "AgeGroup": "Middle",
+      "Reported_R2": 0.9440298289646232,
+      "Reported_RMSE": 7.852697175673473,
+      "Curve_based_R2": -3.588521948527732,
+      "Curve_based_RMSE": 14.679129255946616,
+      "Increment_RMSE": 4.226709246247343,
+      "Increment_Bias": 2.386194677004839,
+      "PI95_mean_width": 53.79061740619223
+    },
+    {
+      "Sample": "EB2-16",
+      "AgeGroup": "Middle",
+      "Reported_R2": 0.8911367951469118,
+      "Reported_RMSE": 12.4673088060636,
+      "Curve_based_R2": 0.23790002479062233,
+      "Curve_based_RMSE": 8.176902246730506,
+      "Increment_RMSE": 4.164368327082183,
+      "Increment_Bias": 2.1717172035391434,
+      "PI95_mean_width": 60.40860908610109
+    },
+    {
+      "Sample": "EB2-17",
+      "AgeGroup": "Middle",
+      "Reported_R2": 0.8858775490464068,
+      "Reported_RMSE": 11.671075722993914,
+      "Curve_based_R2": 0.9064650719226789,
+      "Curve_based_RMSE": 4.222460525162184,
+      "Increment_RMSE": 3.2557366532971312,
+      "Increment_Bias": -0.45350437513445596,
+      "PI95_mean_width": 49.20760224804675
+    },
+    {
+      "Sample": "EB2-2",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.9904801180966876,
+      "Reported_RMSE": 2.5837270891866644,
+      "Curve_based_R2": 0.6443631890112413,
+      "Curve_based_RMSE": 7.360635001407534,
+      "Increment_RMSE": 3.5907266146964623,
+      "Increment_Bias": 1.521666653878821,
+      "PI95_mean_width": 36.27471978633399
+    },
+    {
+      "Sample": "EB2-3",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.9743948365257092,
+      "Reported_RMSE": 5.6782167980574805,
+      "Curve_based_R2": 0.9129215149401899,
+      "Curve_based_RMSE": 5.397052691990427,
+      "Increment_RMSE": 4.82773132602614,
+      "Increment_Bias": -0.29695240204303097,
+      "PI95_mean_width": 40.827819277636905
+    },
+    {
+      "Sample": "EB2-4",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.8013015688905346,
+      "Reported_RMSE": 21.634161755990437,
+      "Curve_based_R2": 0.40105524029448103,
+      "Curve_based_RMSE": 11.41541141472015,
+      "Increment_RMSE": 4.898014644306482,
+      "Increment_Bias": 4.497103282490597,
+      "PI95_mean_width": 66.54388184103577
+    },
+    {
+      "Sample": "EB2-5",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.9785385230179492,
+      "Reported_RMSE": 4.39374249516589,
+      "Curve_based_R2": 0.9530767889696,
+      "Curve_based_RMSE": 3.2796834907420376,
+      "Increment_RMSE": 1.995103455374413,
+      "Increment_Bias": -1.2891701439484269,
+      "PI95_mean_width": 29.063903555917083
+    },
+    {
+      "Sample": "EB2-6",
+      "AgeGroup": "Young",
+      "Reported_R2": 0.9659141077809704,
+      "Reported_RMSE": 6.827280431001702,
+      "Curve_based_R2": 0.9377075003686559,
+      "Curve_based_RMSE": 4.9476523956699126,
+      "Increment_RMSE": 4.224125292518323,
+      "Increment_Bias": -2.083653014484618,
+      "PI95_mean_width": 38.10243851469679
+    },
+    {
+      "Sample": "EB2-7",
+      "AgeGroup": "Old",
+      "Reported_R2": 0.9808475445571744,
+      "Reported_RMSE": 5.596768009133306,
+      "Curve_based_R2": 0.38644855479336315,
+      "Curve_based_RMSE": 7.774726186139418,
+      "Increment_RMSE": 2.5400614512091,
+      "Increment_Bias": -1.5099326606407486,
+      "PI95_mean_width": 63.985610605400666
+    },
+    {
+      "Sample": "EB2-8",
+      "AgeGroup": "Old",
+      "Reported_R2": 0.7395376082762501,
+      "Reported_RMSE": 22.630303683306217,
+      "Curve_based_R2": -1.9013258355729024,
+      "Curve_based_RMSE": 17.166025021105394,
+      "Increment_RMSE": 5.620338943102792,
+      "Increment_Bias": -1.7165177155025564,
+      "PI95_mean_width": 91.6494512112072
+    },
+    {
+      "Sample": "EB2-9",
+      "AgeGroup": "Old",
+      "Reported_R2": 0.9806999232576896,
+      "Reported_RMSE": 4.598151589055895,
+      "Curve_based_R2": 0.2922687497317602,
+      "Curve_based_RMSE": 6.08955425590903,
+      "Increment_RMSE": 3.0591264122327337,
+      "Increment_Bias": 0.42729514369136645,
+      "PI95_mean_width": 59.31000792849309
+    }
+  ]
+}

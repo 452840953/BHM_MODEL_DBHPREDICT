@@ -1,0 +1,131 @@
+{
+  "models": {
+    "candidate_screen": {
+      "description": "Configurable deterministic screening across candidate growth models.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/candidate_screen/candidate_screen.csv"
+      ]
+    },
+    "tree_vb": {
+      "description": "Configurable tree-level von Bertalanffy baseline fitting.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/tree_vb/tree_vb.csv"
+      ]
+    },
+    "bayes_base": {
+      "description": "Configurable Bayesian base model with priors supplied from config or JSON.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/bayes_base/bayes_base.nc",
+        "code_publish/output/model_runs/bayes_base/bayes_base_summary.csv"
+      ]
+    },
+    "bayes_init": {
+      "description": "Configurable paper init Bayesian branch.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/bayes_init/bayes_init.nc",
+        "code_publish/output/model_runs/bayes_init/bayes_init_summary.csv"
+      ]
+    },
+    "bayes_alpha": {
+      "description": "Configurable paper alpha Bayesian branch.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/bayes_alpha/bayes_alpha.nc",
+        "code_publish/output/model_runs/bayes_alpha/bayes_alpha_summary.csv"
+      ]
+    },
+    "bayes_full": {
+      "description": "Configurable paper full Bayesian branch with ARIMA-assisted inertia selection.",
+      "artifact_checks": [
+        "code_publish/output/model_runs/bayes_full/bayes_full.nc",
+        "code_publish/output/model_runs/bayes_full/bayes_full_summary.csv",
+        "code_publish/output/model_runs/bayes_full/arima_order_selection.csv"
+      ]
+    }
+  },
+  "workflows": {
+    "grow_result_01": {
+      "script": "code_publish/pycode/01_fit_grow_result.py",
+      "description": "Preserved 01 script for direct grow_result.csv generation.",
+      "artifact_checks": [
+        "code_publish/output/grow_result.csv"
+      ]
+    },
+    "tree_vb_03": {
+      "script": "code_publish/pycode/03_fit_tree_vonbertalanffy.py",
+      "description": "Preserved 03 script for tree-wise von Bertalanffy fitting.",
+      "artifact_checks": [
+        "code_publish/output/tree_vonbertalanffy/von_bertalanffy_fit_params.csv"
+      ]
+    },
+    "bayes_base_04": {
+      "script": "code_publish/pycode/04_bayes_base_model.py",
+      "description": "Preserved 04 script for the Bayesian base model.",
+      "artifact_checks": [
+        "code_publish/output/bayes/base_model/trace_base_model.nc"
+      ]
+    },
+    "bayes_full_05": {
+      "script": "code_publish/pycode/05_bayes_full_model.py",
+      "description": "Preserved 05 script for the paper full Bayesian model.",
+      "artifact_checks": [
+        "code_publish/output/bayes/full_model/trace_full_model.nc"
+      ]
+    },
+    "logo_cv_06": {
+      "script": "code_publish/pycode/06_bayes_logo_cv.py",
+      "description": "LOGO validation workflow.",
+      "artifact_checks": [
+        "code_publish/output/bayes/logo_cv/logo_cv_results.csv"
+      ]
+    },
+    "stepwise_update_07": {
+      "script": "code_publish/pycode/07_bayes_stepwise_update.py",
+      "description": "Sequential posterior-to-prior updating workflow.",
+      "artifact_checks": [
+        "code_publish/output/bayes/stepwise_update/stepwise_update_results.csv"
+      ]
+    },
+    "bayes_alpha_10": {
+      "script": "code_publish/pycode/10_bayes_alpha_model.py",
+      "description": "Preserved 10 script for the alpha branch.",
+      "artifact_checks": [
+        "code_publish/output/bayes/alpha_model/trace_alpha_model.nc"
+      ]
+    },
+    "bayes_init_11": {
+      "script": "code_publish/pycode/11_bayes_init_model.py",
+      "description": "Preserved 11 script for the init branch.",
+      "artifact_checks": [
+        "code_publish/output/bayes/init_model/trace_init_model.nc"
+      ]
+    },
+    "extended_validation_14": {
+      "script": "code_publish/pycode/14_bayes_extended_validation.py",
+      "description": "Extended validation workflow for paper-style evaluation.",
+      "artifact_checks": [
+        "code_publish/output/bayes/extended_validation/extended_validation_summary.csv"
+      ]
+    },
+    "stepwise_forecast_15": {
+      "script": "code_publish/pycode/15_stepwise_growth_forecast.py",
+      "description": "Stepwise forecast and extrapolation workflow.",
+      "artifact_checks": [
+        "code_publish/output/bayes/stepwise_forecast/all_extended_results.csv"
+      ]
+    },
+    "incremental_tree_16": {
+      "script": "code_publish/pycode/16_incremental_tree_validation.py",
+      "description": "Tree-wise posterior update workflow.",
+      "artifact_checks": [
+        "code_publish/output/bayes/incremental_tree/full_posterior_trace_by_tree.json"
+      ]
+    },
+    "incremental_group_17": {
+      "script": "code_publish/pycode/17_incremental_group_validation.py",
+      "description": "Age-group posterior update workflow.",
+      "artifact_checks": [
+        "code_publish/output/bayes/incremental_group/full_posterior_trace_by_group.json"
+      ]
+    }
+  }
+}

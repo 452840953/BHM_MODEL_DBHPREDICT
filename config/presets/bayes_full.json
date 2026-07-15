@@ -1,0 +1,31 @@
+﻿{
+  "runtime": {
+    "data": "code_publish/data/long_data_for_tree.csv",
+    "output_root": "code_publish/output/model_runs"
+  },
+  "models": {
+    "bayes_full": {
+      "kind": "bayesian",
+      "draws": 1000,
+      "tune": 3000,
+      "chains": 4,
+      "target_accept": 0.99,
+      "arima": {
+        "enabled": true,
+        "source_model": "bayes_alpha",
+        "max_p": 2,
+        "max_q": 2,
+        "selection": "mode"
+      },
+      "priors": {
+        "gamma": { "dist": "Normal", "mu": 0.2, "sigma": 0.2 },
+        "eta_mu": { "dist": "Normal", "mu": 1.0, "sigma": 1.0 },
+        "eta_sd": { "dist": "Normal", "mu": 1.0, "sigma": 1.0 },
+        "sigma_0": { "dist": "Normal", "mu": 1.0, "sigma": 1.0 },
+        "alpha": { "dist": "Normal", "mu": 0.5, "sigma": 1.0 },
+        "m": { "dist": "Beta", "alpha": 2, "beta": 2 }
+      }
+    }
+  }
+}
+

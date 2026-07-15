@@ -1,0 +1,108 @@
+{
+  "figures": {
+    "fig3b": {
+      "description": "Paper Figure 3b: growth-model screening heatmap from grow_result.csv.",
+      "script": "code_publish/pycode/02_plot_grow_result_heatmap.py",
+      "command_args": [
+        "--output",
+        "code_publish/output/figures/fig3/figure3b_grow_result_heatmap.png",
+        "--summary",
+        "code_publish/output/figures/fig3/figure3b_grow_result_heatmap.md"
+      ],
+      "required_inputs": [
+        "code_publish/output/grow_result.csv"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig3/figure3b_grow_result_heatmap.png",
+        "code_publish/output/figures/fig3/figure3b_grow_result_heatmap.md"
+      ]
+    },
+    "fig4a": {
+      "description": "Paper Figure 4a: ARIMA order-selection plot for the full Bayesian model.",
+      "script": "code_publish/pycode/18_arima_selection_plot.py",
+      "command_args": [
+        "--source-mode",
+        "paper_matrix",
+        "--output-dir",
+        "code_publish/output/figures/fig4a"
+      ],
+      "required_inputs": [
+        "code_publish/config/paper_reproduction_manifest.json",
+        "code_publish/reproduction_assets/fig4a/fig4a_paper_matrix_long.csv",
+        "code_publish/reproduction_assets/fig4a/paper_source_heatmap.png"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig4a/arima_selection_fig4a.png",
+        "code_publish/output/figures/fig4a/arima_selection_summary.csv"
+      ]
+    },
+    "fig4b": {
+      "description": "Paper Figure 4b: comparison across selected Bayesian branches and deterministic fitting.",
+      "script": "code_publish/pycode/13_bayes_model_compare.py",
+      "command_args": [
+        "--output-dir",
+        "code_publish/output/figures/fig4b"
+      ],
+      "required_inputs": [
+        "code_publish/output/weights/2026-07-10/bayes_models/full/trace_full_model.nc",
+        "code_publish/output/weights/2026-07-10/bayes_models/init/trace_full_model.nc",
+        "code_publish/output/weights/2026-07-10/bayes_models/alpha/trace_full_model.nc"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig4b/von_bertalanffy_fits.png",
+        "code_publish/output/figures/fig4b/r2_bayes_vs_deterministic_multiple.csv"
+      ]
+    },
+    "fig5": {
+      "description": "Paper Figure 5: MCMC diagnostic plot for the recovered full-model trace.",
+      "script": "code_publish/pycode/20_bayes_fig5_mcmc_diagnostics.py",
+      "command_args": [
+        "--source-mode",
+        "paper_manifest",
+        "--output-dir",
+        "code_publish/output/figures/fig5"
+      ],
+      "required_inputs": [
+        "code_publish/config/paper_reproduction_manifest.json",
+        "code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc",
+        "code_publish/reproduction_assets/fig5/table3_closest_posterior/summary_full_model.csv"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig5/figure5_mcmc_diagnostics.png",
+        "code_publish/output/figures/fig5/figure5_key_parameter_summary.csv"
+      ]
+    },
+    "fig6": {
+      "description": "Paper Figure 6: LOGO validation and extrapolation plot based on recovered result tables.",
+      "script": "code_publish/pycode/21_bayes_fig6_logo_results.py",
+      "command_args": [
+        "--output-dir",
+        "code_publish/output/figures/fig6"
+      ],
+      "required_inputs": [
+        "code_publish/output/results/2026-07-10/fig6/all_extended_results.csv",
+        "code_publish/output/weights/2026-07-10/fig6_logo/conditional_sampling_results.csv"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig6/figure6_logo_results.png",
+        "code_publish/output/figures/fig6/figure6_logo_summary.csv"
+      ]
+    },
+    "fig7": {
+      "description": "Paper Figure 7: tree-wise and age-wise posterior update distributions.",
+      "script": "code_publish/pycode/19_bayes_fig7_parameter_evolution.py",
+      "command_args": [
+        "--output-dir",
+        "code_publish/output/figures/fig7"
+      ],
+      "required_inputs": [
+        "code_publish/output/weights/2026-07-10/fig7/trace_tree_1.nc",
+        "code_publish/output/weights/2026-07-10/fig7/groupwise/trace_group_young.nc"
+      ],
+      "artifact_checks": [
+        "code_publish/output/figures/fig7/figure7_parameter_updates.png",
+        "code_publish/output/figures/fig7/figure7_parameter_updates_summary.csv"
+      ]
+    }
+  }
+}

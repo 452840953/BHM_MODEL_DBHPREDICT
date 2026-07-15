@@ -1,0 +1,9 @@
+parameter,mean,q2.5,q97.5,trace_path
+rho1,1.290589250299285,1.1471211431755872,1.4298511538198972,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+eta_sd,1.7449769695727986,0.8146813877832617,2.6594517601209287,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+rho2,-0.3966124848688316,-0.5266366321302731,-0.2583633587108092,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+sigma_0,4.648171988595437,4.097821499130279,5.2821374984902585,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+gamma,0.32583821275465197,0.24969478660480224,0.4205534370961969,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+alpha,-0.2097019884856267,-0.26081296680606697,-0.15717118669358593,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+eta_mu,6.749881168271871,5.3509413696538966,8.00253233094802,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc
+m,0.3715475392811876,0.30937408313329534,0.433699933885272,G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc

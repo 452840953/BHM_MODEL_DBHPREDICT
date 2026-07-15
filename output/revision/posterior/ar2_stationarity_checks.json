@@ -1,0 +1,14 @@
+{
+  "trace": "G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc",
+  "summary": "G:/wood/2030/code_publish/reproduction_assets/fig5/table3_closest_posterior/summary_full_model.csv",
+  "rho1_posterior_mean": 1.290589250299285,
+  "rho2_posterior_mean": -0.3966124848688316,
+  "stationary_share": 1.0,
+  "stationary_draws": 4000,
+  "posterior_draws": 4000,
+  "conditions": {
+    "rho2_between_minus1_and_1": true,
+    "rho1_plus_rho2_less_than_1": true,
+    "rho2_minus_rho1_less_than_1": true
+  }
+}

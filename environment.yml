@@ -1,0 +1,17 @@
+name: bayes_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - arviz
+  - matplotlib
+  - numpy
+  - pandas
+  - pymc
+  - scipy
+  - scikit-learn
+  - pip
+  - pip:
+      - pypdf
+      - pymupdf
+

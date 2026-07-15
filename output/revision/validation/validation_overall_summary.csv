@@ -1,0 +1,14 @@
+Metric,Value
+Mean reported cumulative R2,0.9363589057875323
+Trees with reported R2 > 0.8,15.0
+Trees with reported R2 > 0.9,12.0
+Mean reported cumulative RMSE (mm),8.20843453230517
+Mean curve-based R2 from bundled curves,-0.23041567832257198
+Mean curve-based RMSE from bundled curves (mm),9.24779306106771
+Mean 95% PI coverage,1.0
+Mean 95% PI width (mm),53.61696666327293
+Min 95% PI width (mm),18.758997573058842
+Max 95% PI width (mm),113.86359491302056
+Mean increment RMSE (mm),3.9524618741769872
+Mean increment bias (mm),-0.12741637978349718
+Mean increment 95% PI width (mm),11.591178027395305

@@ -1,0 +1,20 @@
+{
+  "fig5": {
+    "description": "Fixed posterior assets for Route 1 reproduction of Fig. 5 and Table 3.",
+    "summary": "code_publish/reproduction_assets/fig5/table3_closest_posterior/summary_full_model.csv",
+    "trace": "code_publish/reproduction_assets/fig5/table3_closest_posterior/trace_full_model.nc",
+    "provenance": [
+      "oldcode/2030/new/arima/trace/trace_full_model/summary_full_model.csv",
+      "oldcode/2030/new/arima/trace/trace_full_model/trace_full_model.nc"
+    ]
+  },
+  "fig4a": {
+    "description": "Paper-image-extracted heatmap matrix for Route 1 reproduction of Fig. 4a.",
+    "matrix_csv": "code_publish/reproduction_assets/fig4a/fig4a_paper_matrix_long.csv",
+    "source_image": "code_publish/reproduction_assets/fig4a/paper_source_heatmap.png",
+    "provenance": [
+      "oldcode/2030/new/arima/下载.png",
+      "oldcode/2030/sidisong.ipynb"
+    ]
+  }
+}
