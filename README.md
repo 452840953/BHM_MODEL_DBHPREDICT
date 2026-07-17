@@ -113,15 +113,3 @@ For the detailed mapping between model names, scripts, and outputs, see [MODEL_C
 - Bundled paper-side results and weights are stored under [output/](./output/).
 
 The repository is organized so that paper-figure reproduction can reuse fixed assets directly, without requiring users to regenerate every intermediate result from scratch.
-
-## Additional Documentation
-
-- [PAPER_FIGURE_GUIDE.md](./PAPER_FIGURE_GUIDE.md): figure-by-figure mapping from repository assets to paper outputs
-- [MODEL_CATALOG.md](./MODEL_CATALOG.md): model families, preserved workflows, and output locations
-- [REVISION_GUIDE.md](./REVISION_GUIDE.md): manuscript-revision support notes for the archived revision workflow
-
-## Notes
-
-- `reproduce_paper.py` is the best entry point for most external users.
-- The public package includes both reproducibility assets and reusable modelling code, but the figure-reproduction path is the most self-contained workflow.
-- Some scripts under `pycode/` are preserved project workflows rather than polished end-user APIs.
