@@ -1,137 +1,127 @@
-# code_publish
+# BHM_MODEL_DBHPREDICT
 
-`code_publish` is the publish-facing package for this project.
+Public code and processed data for the paper:
 
-It only exposes two routes:
+*A dynamic Bayesian hierarchical model of individual-tree DBH growth under small-sample conditions*
 
-1. `Route 1`: reproduce the paper figures from bundled data, bundled weights, and bundled result tables
-2. `Route 2`: run configurable models and preserved paper workflows on your own data and prior settings
+This repository provides a reproducibility package for individual-tree diameter at breast height (DBH) modelling in a small-sample forestry setting. It includes the processed EB2 dataset, bundled paper-reproduction assets, figure-generation scripts, and reusable Bayesian and deterministic model code.
 
-## Environment
+## What This Repository Is For
 
-All commands should be run with:
+This repository supports two main use cases:
 
-```powershell
-F:\anaconda\envs\bayes_env\python.exe
-```
+1. Reproduce the paper figures from bundled data, bundled weights, and bundled result tables.
+2. Inspect and reuse the modelling code, presets, and preserved workflows for related analyses.
 
-## Structure
+If you only want to rebuild the paper figures, start with `reproduce_paper.py`.
 
-- `config/`
-  - default runtime config
-  - model presets
-  - route registries
+## Repository Contents
+
 - `data/`
-  - bundled release data
+  - processed release data used by the public package
+- `reproduction_assets/`
+  - fixed assets pinned to paper-figure reproduction
+- `output/`
+  - bundled paper figures, result tables, weights, and derived outputs
 - `model/`
   - reusable deterministic and Bayesian model definitions
 - `pycode/`
-  - preserved script-level implementations from the cleaned migration
-- `output/`
-  - bundled weights
-  - bundled result tables
-  - generated figures
-  - user model outputs
+  - preserved script-level workflows used in the project
 - `reproduce_paper.py`
-  - Route 1 entry point
+  - entry point for paper-figure reproduction
 - `run_model.py`
-  - Route 2 entry point
+  - entry point for configurable model families and preserved workflows
 
-## Route 1
+## Quick Start
 
-Use Route 1 when you want to rebuild the paper figures without retraining.
+Run commands from the repository root.
 
-Route 1 is pinned to immutable paper-reproduction assets under:
+Create the environment with Conda:
 
-- `code_publish/reproduction_assets/`
-- `code_publish/config/paper_reproduction_manifest.json`
+```powershell
+conda env create -f environment.yml
+conda activate bayes_env
+```
 
-This route should stay stable even if you later run Route 2 and generate new model outputs.
+Or install the Python dependencies into an existing Python 3.11 environment:
+
+```powershell
+pip install -r requirements.txt
+```
+
+## Reproduce Paper Figures
+
+The most stable public entry point is the paper-reproduction route. It reuses bundled assets and does not require retraining.
 
 List supported figures:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\reproduce_paper.py list
+python reproduce_paper.py list
 ```
 
-Check bundled inputs and current figure outputs:
+Check which bundled inputs and figure outputs are present:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\reproduce_paper.py status
+python reproduce_paper.py status
 ```
 
 Render one figure:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\reproduce_paper.py run --name fig7
+python reproduce_paper.py run --name fig7
 ```
 
 Render all supported figures:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\reproduce_paper.py run-all
+python reproduce_paper.py run-all
 ```
 
-## Route 2
+Supported paper figures currently include `fig3b`, `fig4a`, `fig4b`, `fig5`, `fig6`, and `fig7`.
 
-Use Route 2 when you want to fit the paper models again, change priors, swap data, or run validation and forecasting workflows.
+Generated figures are written under `output/figures/`.
 
-Route 2 is the model-code branch for open use by others.
+## Reuse The Modelling Code
 
-- It should be treated as independent from paper-figure reproduction.
-- If you train new models, save new traces, or change priors, that should not rewrite the fixed Route 1 assets.
-- Route 2 outputs are meant to be consumed explicitly, either by downstream analysis scripts or by Route 1 only when you pass custom arguments on purpose.
+For users who want to inspect the reusable modelling layer rather than only reproduce figures, the repository also exposes configurable model families and preserved workflow scripts.
 
 List configurable model families:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\run_model.py list-models
+python run_model.py list-models
 ```
 
-List preserved original-style workflows:
+List preserved workflows:
 
 ```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\run_model.py list-workflows
+python run_model.py list-workflows
 ```
 
-Train one configurable model family:
+This modelling route includes:
 
-```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\run_model.py run-model --name bayes_full
-```
+- deterministic candidate screening
+- tree-wise von Bertalanffy fitting
+- Bayesian base, init, alpha, and full model branches
+- preserved project workflows for validation, updating, and forecasting
 
-Train one model family with custom priors:
+For the detailed mapping between model names, scripts, and outputs, see [MODEL_CATALOG.md](./MODEL_CATALOG.md).
 
-```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\run_model.py run-model --name bayes_full --config code_publish\config\default_config.json --params-file your_priors.json
-```
+## Data And Outputs
 
-Run one preserved workflow script:
+- The processed public dataset is in [data/long_data_for_tree.csv](./data/long_data_for_tree.csv).
+- Bundled reproduction assets are stored in [reproduction_assets/](./reproduction_assets/).
+- Bundled paper-side results and weights are stored under [output/](./output/).
 
-```powershell
-F:\anaconda\envs\bayes_env\python.exe code_publish\run_model.py run-workflow --name stepwise_forecast_15
-```
+The repository is organized so that paper-figure reproduction can reuse fixed assets directly, without requiring users to regenerate every intermediate result from scratch.
 
-## Revision Support
+## Additional Documentation
 
-The publish package also contains revision-support scripts that reuse the archived paper assets instead of retraining:
+- [PAPER_FIGURE_GUIDE.md](./PAPER_FIGURE_GUIDE.md): figure-by-figure mapping from repository assets to paper outputs
+- [MODEL_CATALOG.md](./MODEL_CATALOG.md): model families, preserved workflows, and output locations
+- [REVISION_GUIDE.md](./REVISION_GUIDE.md): manuscript-revision support notes for the archived revision workflow
 
-- `pycode/24_revision_validation_analysis.py`
-  - computes interval-width summaries, increment-level RMSE/bias, and weighted-R2 sensitivity from the bundled Fig. 6 assets
-- `pycode/25_revision_posterior_checks.py`
-  - audits the paper-pinned posterior for AR(2) stationarity and posterior-vs-prior shifts used in the Table 3 discussion
-- outputs are written under `code_publish/output/revision/`
+## Notes
 
-These scripts are intended to support manuscript revision and response-to-reviewers work. They do not overwrite the fixed paper-reproduction assets.
-
-## Key Notes
-
-- Route 1 is figure-focused and does not retrain by default.
-- Route 2 is model-focused and keeps generated traces and summaries under `code_publish/output/`.
-- Route 1 uses fixed reproduction assets and should not be used as the source of truth for reusable model training code.
-- The bundled paper assets live under:
-  - `code_publish/reproduction_assets/`
-  - `code_publish/output/results/`
-- The detailed paper mapping is documented in:
-  - `code_publish/PAPER_FIGURE_GUIDE.md`
-  - `code_publish/MODEL_CATALOG.md`
+- `reproduce_paper.py` is the best entry point for most external users.
+- The public package includes both reproducibility assets and reusable modelling code, but the figure-reproduction path is the most self-contained workflow.
+- Some scripts under `pycode/` are preserved project workflows rather than polished end-user APIs.
